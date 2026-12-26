@@ -18,3 +18,12 @@ git push
 
 ## 更新记录
 - 2026-12-26 创建项目
+
+## 怎么用这个仓库
+
+1. 改文件
+2. `git add .` 暂存
+3. `git commit -m "说明"` 存档
+4. `git push` 上传
+
+网站地址：https://qiqlinlin0718-oss.github.io/github-demo/
