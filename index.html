@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>我的第一个 GitHub 页面</title>
+<style>
+  :root { --ink:#1f2328; --muted:#59636e; --line:#d1d9e0; --accent:#0969da; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+    background: radial-gradient(circle at 20% 20%, #eaf3ff, #f6f8fa 60%);
+    color: var(--ink); padding: 32px 20px;
+  }
+  .card {
+    width: 100%; max-width: 640px; background: #fff; border: 1px solid var(--line);
+    border-radius: 16px; padding: 40px 36px; box-shadow: 0 12px 32px rgba(31,35,40,.08);
+  }
+  .badge {
+    display: inline-block; font-size: 13px; color: var(--accent); background: #ddf4ff;
+    border-radius: 999px; padding: 4px 12px; margin-bottom: 20px;
+  }
+  h1 { font-size: 26px; margin: 0 0 12px; letter-spacing: -.01em; }
+  p { line-height: 1.75; color: var(--muted); margin: 0 0 16px; font-size: 15px; }
+  ul { margin: 0 0 24px; padding-left: 20px; color: var(--muted); line-height: 1.9; font-size: 15px; }
+  code {
+    font-family: ui-monospace, Consolas, monospace; font-size: 13px;
+    background: #f6f8fa; border: 1px solid var(--line); border-radius: 6px; padding: 2px 6px;
+  }
+  .foot { border-top: 1px solid var(--line); padding-top: 18px; font-size: 13px; color: var(--muted); }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+  <main class="card">
+    <span class="badge">GitHub Pages 已生效</span>
+    <h1>这是我的第一个 GitHub 页面</h1>
+    <p>你看到的这个网页，就是一个纯文本的 <code>index.html</code> 文件。它被提交到仓库后，由 GitHub Pages 自动发布成网址，不需要买服务器、不需要配置环境。</p>
+    <ul>
+      <li>仓库：<a href="https://github.com/qiqlinlin0718-oss/github-demo">qiqlinlin0718-oss/github-demo</a></li>
+      <li>修改方式：改代码 → <code>git add</code> → <code>git commit</code> → <code>git push</code></li>
+      <li>推送完成后约 1 分钟，这个页面自动更新</li>
+    </ul>
+    <p class="foot">版本记录看仓库的 commits 页；想让朋友看到，直接把这个网址发给他。</p>
+  </main>
+</body>
+</html>
